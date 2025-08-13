@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaPod – The Future of Sound</title>
+    <link rel="stylesheet" href="product.css" />
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>The Future of Sound is Here</h1>
+            <p>Experience unmatched audio clarity and comfort with NovaPod.</p>
+            <a href="#pricing" class="btn-primary">Buy Now</a>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why You'll Love NovaPod</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Crystal Clear Sound</h3>
+                <p>Immerse yourself in studio-grade audio anywhere.</p>
+            </div>
+            <div class="feature-card">
+                <h3>48h Battery</h3>
+                <p>Stay powered for days without charging.</p>
+            </div>
+            <div class="feature-card">
+                <h3>All-Day Comfort</h3>
+                <p>Designed to fit perfectly and feel weightless.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Water Resistant</h3>
+                <p>Perfect for workouts, rain, and adventures.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>"Best headphones I've ever owned! The sound is phenomenal."</p>
+                <div class="stars">★★★★★</div>
+                <span>- Alex R.</span>
+            </div>
+            <div class="testimonial-card">
+                <p>"Battery life is unreal. I use them daily and rarely charge."</p>
+                <div class="stars">★★★★★</div>
+                <span>- Jamie L.</span>
+            </div>
+            <div class="testimonial-card">
+                <p>"Super comfortable for long listening sessions. Highly recommend."</p>
+                <div class="stars">★★★★☆</div>
+                <span>- Morgan K.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <h2>Choose Your Plan</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Standard</h3>
+                <p class="price">$99</p>
+                <ul>
+                    <li>Crystal Clear Sound</li>
+                    <li>24h Battery Life</li>
+                    <li>Water Resistant</li>
+                </ul>
+                <a href="#" class="btn-primary">Buy Now</a>
+            </div>
+            <div class="pricing-card popular">
+                <h3>Pro</h3>
+                <p class="price">$149</p>
+                <ul>
+                    <li>Studio-Grade Sound</li>
+                    <li>48h Battery Life</li>
+                    <li>Water Resistant + Noise Canceling</li>
+                </ul>
+                <a href="#" class="btn-primary">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <h2>Get Your NovaPod Today</h2>
+        <p>Don’t miss out on the next evolution in sound technology.</p>
+        <a href="#pricing" class="btn-primary">Order Now</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 NovaTech. All rights reserved.</p>
+        <p>Contact: support@novapod.com | <a href="#">Privacy Policy</a></p>
+    </footer>
+
+</body>
+</html>
